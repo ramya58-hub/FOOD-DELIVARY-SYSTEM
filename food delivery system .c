@@ -1,3 +1,7 @@
+// This program is used to order food online by displaying a menu and allowing customers to select items and quantities 
+   It calculates the total bill and displays the estimated delivery time. //
+       
+
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
@@ -79,7 +83,6 @@ void printBill(struct MenuItem menu[], struct Order orders[], int orderCount, fl
 }
 
 int main() {
-    struct MenuItem menu[MAX_ITEMS] = {
         {1, "Burger", 5.99},
         {2, "Pizza", 8.49},
         {3, "Pasta", 6.75},
